@@ -1,0 +1,21 @@
+{
+  "soundbarrier.configuration.speed": "速度判定",
+  "soundbarrier.configuration.speedOfSound": "音速（米/秒）",
+  "soundbarrier.configuration.transonicStart": "跨音速起点（马赫）",
+  "soundbarrier.configuration.minStructureSize": "最小结构尺寸（格）",
+  "soundbarrier.configuration.sound": "音效",
+  "soundbarrier.configuration.enabled": "启用",
+  "soundbarrier.configuration.boomVolume": "音爆音量",
+  "soundbarrier.configuration.loopVolume": "突破后风啸音量（只播一次）",
+  "soundbarrier.configuration.delayDistantBooms": "远处音爆按声速延迟",
+  "soundbarrier.configuration.hearingRange": "音爆可听距离（格）",
+  "soundbarrier.configuration.particles": "视觉特效",
+  "soundbarrier.configuration.density": "特效不透明度",
+  "soundbarrier.configuration.vaporCone": "蒸汽锥",
+  "soundbarrier.configuration.shockRing": "冲击波环",
+  "soundbarrier.configuration.effectScale": "特效尺寸倍率",
+  "soundbarrier.configuration.camera": "镜头",
+  "soundbarrier.configuration.shake": "镜头震动",
+  "soundbarrier.configuration.shakeStrength": "震动强度",
+  "soundbarrier.configuration.debugHud": "在动作栏显示马赫数"
+}
