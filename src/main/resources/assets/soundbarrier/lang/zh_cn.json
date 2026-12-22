@@ -17,5 +17,8 @@
   "soundbarrier.configuration.camera": "镜头",
   "soundbarrier.configuration.shake": "镜头震动",
   "soundbarrier.configuration.shakeStrength": "震动强度",
-  "soundbarrier.configuration.debugHud": "在动作栏显示马赫数"
+  "soundbarrier.configuration.debugHud": "在动作栏显示马赫数",
+  "subtitles.soundbarrier.boom": "音爆",
+  "subtitles.soundbarrier.boom_far": "远处的音爆",
+  "subtitles.soundbarrier.wind": "气流呼啸"
 }

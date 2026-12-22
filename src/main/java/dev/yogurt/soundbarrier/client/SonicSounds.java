@@ -10,39 +10,31 @@ import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.phys.Vec3;
-import net.neoforged.fml.ModList;
+import dev.yogurt.soundbarrier.SoundBarrier;
 
-/** Sound ids and playback. Uses ProjecT MACH sounds when present (looked up by id, nothing copied). */
+/** Sound ids and playback. The sounds ship with this mod (originally from ProjecT MACH, see CREDITS.txt). */
 final class SonicSounds {
     private SonicSounds() {}
 
-    private static Boolean mach;
-
-    static boolean hasMach() {
-        if (mach == null) mach = ModList.get().isLoaded("projectmach");
-        return mach;
-    }
-
-    private static SoundEvent ev(String id) {
-        return SoundEvent.createVariableRangeEvent(ResourceLocation.parse(id));
+    private static SoundEvent ev(String path) {
+        return SoundEvent.createVariableRangeEvent(ResourceLocation.fromNamespaceAndPath(SoundBarrier.MOD_ID, path));
     }
 
     /** The boom heard on board / right next to the structure when it crosses Mach 1. */
     static SoundEvent boomClose() {
-        return hasMach() ? ev("projectmach:boom_crossing") : ev("minecraft:entity.generic.explode");
+        return ev("boom_crossing");
     }
 
     /** The boom an outside observer hears, picked by distance. */
     static SoundEvent boomForDistance(double dist) {
-        if (!hasMach()) return ev("minecraft:entity.generic.explode");
-        if (dist < 64) return ev("projectmach:boom_pass_near");
-        if (dist < 256) return ev("projectmach:boom_pass_mid");
-        if (dist < 768) return ev("projectmach:boom_pass_far");
-        return ev("projectmach:boom_pass_vfar");
+        if (dist < 64) return ev("boom_pass_near");
+        if (dist < 256) return ev("boom_pass_mid");
+        if (dist < 768) return ev("boom_pass_far");
+        return ev("boom_pass_vfar");
     }
 
     static SoundEvent windOnce() {
-        return hasMach() ? ev("projectmach:wind_stage2") : ev("minecraft:item.elytra.flying");
+        return ev("wind");
     }
 
     /**

@@ -33,7 +33,6 @@ Minecraft 1.21.1 · NeoForge 21.1 · client-side (servers do not need it)
 ## Requirements
 
 - [Sable](https://modrinth.com/mod/sable) 2.x (comes with Create Aeronautics)
-- Optional: **ProjecT MACH**. When it is installed its sounds are used. Otherwise vanilla sounds are used.
 
 ## Building
 
@@ -46,7 +45,8 @@ The result is in `build/libs/`.
 
 ## Credits and licence
 
-- Effect textures (`vapor_cone`, `shock_cone`, `shockwave_ring`) are from **ProjecT MACH** by Kiriha982, used unmodified under CC BY-NC-SA 4.0.
-- Sounds are not included. ProjecT MACH's sounds are played by id when that mod is present.
+- **Sounds: Kiriha982.** The six boom / wind sounds are from ProjecT MACH, used unmodified under CC BY-NC-SA 4.0.
+- **Effect textures: Kiriha982.** `vapor_cone`, `shock_cone` and `shockwave_ring` are from ProjecT MACH, used unmodified under CC BY-NC-SA 4.0.
+- `CREDITS.txt` lists every file.
 
 Author: Marcus-Song. Licensed under **CC BY-NC-SA 4.0** (see `LICENSE`): non-commercial use only, share alike, credit the authors.

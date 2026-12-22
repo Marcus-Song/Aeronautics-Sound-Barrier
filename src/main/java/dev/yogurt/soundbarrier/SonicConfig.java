@@ -39,7 +39,7 @@ public final class SonicConfig {
                 .defineInRange("minStructureSize", 2.0, 0.0, 64.0);
         b.pop();
 
-        b.comment("Sounds. ProjecT MACH sounds are used when that mod is installed, vanilla sounds otherwise.").push("sound");
+        b.push("sound");
         SOUNDS = b.define("enabled", true);
         BOOM_VOLUME = b.defineInRange("boomVolume", 1.0, 0.0, 4.0);
         LOOP_VOLUME = b.comment("Volume of the rushing wind played once (8 s) after breaking the barrier.")

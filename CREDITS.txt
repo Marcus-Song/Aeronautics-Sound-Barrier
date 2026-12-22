@@ -1,8 +1,16 @@
 Aeronautics: Sound Barrier - credits
 
-Effect textures (assets/soundbarrier/textures/effect/vapor_cone.png, shock_cone.png, shockwave_ring.png)
-are taken unmodified from ProjecT MACH by Kiriha982, licensed CC BY-NC-SA 4.0
-(https://creativecommons.org/licenses/by-nc-sa/4.0/).
-Sounds are not included: when ProjecT MACH is installed its sounds are played by id.
+Sounds:   Kiriha982
+Textures: Kiriha982
+Both taken unmodified from ProjecT MACH, licensed CC BY-NC-SA 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/):
+
+  Textures  assets/soundbarrier/textures/effect/
+            vapor_cone.png, shock_cone.png, shockwave_ring.png
+  Sounds    assets/soundbarrier/sounds/
+            sonic_crossing.ogg, boom_pass_near.ogg, boom_pass_mid.ogg,
+            boom_pass_far.ogg, boom_pass_vfar.ogg, wind_loop.ogg
+
+Code and icon: Marcus-Song.
 
 This mod is distributed under the same licence, CC BY-NC-SA 4.0. Non-commercial use only.

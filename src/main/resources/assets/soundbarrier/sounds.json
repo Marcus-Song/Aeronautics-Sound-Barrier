@@ -1,0 +1,8 @@
+{
+  "boom_crossing": { "category": "ambient", "subtitle": "subtitles.soundbarrier.boom", "sounds": ["soundbarrier:sonic_crossing"] },
+  "boom_pass_near": { "category": "ambient", "subtitle": "subtitles.soundbarrier.boom", "sounds": ["soundbarrier:boom_pass_near"] },
+  "boom_pass_mid": { "category": "ambient", "subtitle": "subtitles.soundbarrier.boom", "sounds": ["soundbarrier:boom_pass_mid"] },
+  "boom_pass_far": { "category": "ambient", "subtitle": "subtitles.soundbarrier.boom_far", "sounds": ["soundbarrier:boom_pass_far"] },
+  "boom_pass_vfar": { "category": "ambient", "subtitle": "subtitles.soundbarrier.boom_far", "sounds": ["soundbarrier:boom_pass_vfar"] },
+  "wind": { "category": "ambient", "subtitle": "subtitles.soundbarrier.wind", "sounds": [{ "name": "soundbarrier:wind_loop", "stream": true }] }
+}

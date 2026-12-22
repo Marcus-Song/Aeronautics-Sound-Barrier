@@ -8,7 +8,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 authors="Marcus-Song"
 logoFile="soundbarrier_icon.png"
-credits="Effect textures from ProjecT MACH by Kiriha982 (CC BY-NC-SA 4.0); its sounds are played by id when that mod is installed."
+credits="Sounds: Kiriha982. Effect textures: Kiriha982. Both from ProjecT MACH, CC BY-NC-SA 4.0."
 description='''
 Sonic booms, vapour cones and shock rings for fast Sable / Create Aeronautics physics structures.
 Client side: servers do not need it.
@@ -33,12 +33,5 @@ displayTest="IGNORE_ALL_VERSION"
     modId="sable"
     type="required"
     versionRange="[2.0,)"
-    ordering="AFTER"
-    side="CLIENT"
-
-[[dependencies.${mod_id}]]
-    modId="projectmach"
-    type="optional"
-    versionRange="[1.0,)"
     ordering="AFTER"
     side="CLIENT"
