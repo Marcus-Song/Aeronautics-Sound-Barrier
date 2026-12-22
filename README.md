@@ -49,6 +49,7 @@ The result is in `build/libs/`.
 
 - **Sounds: Kiriha982.** The six boom / wind sounds are from ProjecT MACH, used unmodified under CC BY-NC-SA 4.0.
 - **Effect textures: Kiriha982.** `vapor_cone`, `shock_cone` and `shockwave_ring` are from ProjecT MACH, used unmodified under CC BY-NC-SA 4.0.
+- Sounds and textures are used with Kiriha982's permission.
 - `CREDITS.txt` lists every file.
 
 Author: Marcus-Song. Licensed under **CC BY-NC-SA 4.0** (see `LICENSE`): non-commercial use only, share alike, credit the authors.
