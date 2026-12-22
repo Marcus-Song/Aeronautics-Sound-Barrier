@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="CC BY-NC-SA 4.0"
+
+[[mods]]
+modId="soundbarrier"
+version="0.3.0"
+displayName="Aeronautics: Sound Barrier"
+authors="酸奶"
+credits="Sounds: ProjecT MACH by Kiriha982 (CC BY-NC-SA 4.0), used by reference when that mod is installed."
+description='''
+Sonic booms, vapour cones and shock rings for fast Sable / Create Aeronautics physics structures.
+Client side: servers do not need it.
+'''
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.soundbarrier]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.200,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.soundbarrier]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.soundbarrier]]
+    modId="sable"
+    type="required"
+    versionRange="[2.0,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.soundbarrier]]
+    modId="projectmach"
+    type="optional"
+    versionRange="[1.0,)"
+    ordering="AFTER"
+    side="CLIENT"
