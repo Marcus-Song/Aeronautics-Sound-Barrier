@@ -49,4 +49,4 @@ The result is in `build/libs/`.
 - Effect textures (`vapor_cone`, `shock_cone`, `shockwave_ring`) are from **ProjecT MACH** by Kiriha982, used unmodified under CC BY-NC-SA 4.0.
 - Sounds are not included. ProjecT MACH's sounds are played by id when that mod is present.
 
-Author: 酸奶. Licensed under **CC BY-NC-SA 4.0** (see `LICENSE`): non-commercial use only, share alike, credit the authors.
+Author: Marcus-Song. Licensed under **CC BY-NC-SA 4.0** (see `LICENSE`): non-commercial use only, share alike, credit the authors.

@@ -6,8 +6,9 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="酸奶"
-credits="Sounds: ProjecT MACH by Kiriha982 (CC BY-NC-SA 4.0), used by reference when that mod is installed."
+authors="Marcus-Song"
+logoFile="soundbarrier_icon.png"
+credits="Effect textures from ProjecT MACH by Kiriha982 (CC BY-NC-SA 4.0); its sounds are played by id when that mod is installed."
 description='''
 Sonic booms, vapour cones and shock rings for fast Sable / Create Aeronautics physics structures.
 Client side: servers do not need it.
