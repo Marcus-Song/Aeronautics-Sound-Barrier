@@ -18,6 +18,8 @@ Minecraft 1.21.1 · NeoForge 21.1 · client-side (servers do not need it)
 - Effects are sized to the craft's own block bounds and flight direction.
 - Rendering uses a few textured meshes, no particles.
 
+![Showcase](showcase.png)
+
 ## Configuration
 
 `config/soundbarrier-client.toml`
